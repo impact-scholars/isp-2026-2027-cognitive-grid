@@ -1,3 +1,4 @@
+
 version: 1
 
 # Your paper's metadata. Fill in the form below; do not add `extends:`.
@@ -8,26 +9,52 @@ project:
   id: isp-2026-2027-cognitive-grid
   title: CHANGE-ME (your paper title)
   github: https://github.com/impact-scholars/isp-2026-2027-cognitive-grid
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+
+  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-author
+  authors:
+    - name:
+        given: Adarsha
+        family: Bhattacharjee
+      orcid: 0009-0003-6716-1781
+      affiliations:
+        - Manipal Institute of Technology
+      email: bhattacharjeeadarsha@gmail.com
+      corresponding: true
+      roles:
+        - conceptualization
+        - writing - original draft
+
+    - name:
+        given: Nimra
+        family: Amin
+      orcid: 0000-0003-2022-2527
+      roles:
+        - conceptualization
+        - writing - original draft
+
+    - name:
+        given: Hebat AllA
+        family: Elmalahy
+      orcid: 0009-0000-9439-0123
+      roles:
+        - conceptualization
+        - writing - original draft
+
+    - name:
+        given: Ahmed
+        family: Ramadan
+      orcid: 0009-0002-7354-7675
+      roles:
+        - conceptualization
+        - writing - original draft
+
+  keywords:
+    - keyword one
+    # - keyword two
+
   bibliography:
     - bib.bib
+
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
     oaktree-sapling:
       edition: isp-2026-2027
